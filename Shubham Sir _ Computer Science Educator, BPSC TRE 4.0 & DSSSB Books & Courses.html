@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Sir | Computer Science Educator, BPSC TRE 4.0 &amp; DSSSB Books &amp; Courses</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .hero-bg {
+      background-color: #091326;
+      background-image:
+        radial-gradient(circle at 82% 20%, rgba(6, 182, 212, 0.22), transparent 42%),
+        radial-gradient(circle at 12% 78%, rgba(245, 158, 11, 0.16), transparent 38%),
+        linear-gradient(135deg, #071020 0%, #0f1f3d 55%, #0c2340 100%);
+    }
+    .circuit-grid {
+      background-image:
+        linear-gradient(rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    .page-view {
+      display: none;
+      animation: fadeIn 0.22s ease-out;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .card-lift {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 28px -12px rgba(15, 23, 42, 0.15);
+      border-color: #67e8f9;
+    }
+    .nav-link.active-nav {
+      color: #22d3ee;
+      background-color: rgba(34, 211, 238, 0.12);
+    }
+    .btn-amazon { background-color: #ff9900; color: #111827; }
+    .btn-amazon:hover { background-color: #f59e0b; }
+    .btn-flipkart { background-color: #2874f0; color: #ffffff; }
+    .btn-flipkart:hover { background-color: #1d4ed8; }
+    .btn-kautilya { background-color: #0f172a; color: #ffffff; }
+    .btn-kautilya:hover { background-color: #1e293b; }
+    .btn-prp { background-color: #059669; color: #ffffff; }
+    .btn-prp:hover { background-color: #047857; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Dark Navy Header -->
+  <header class="sticky top-0 z-40 bg-slate-950/95 backdrop-blur border-b border-slate-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#home" data-route="home" class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-full bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-slate-950 font-extrabold text-sm shrink-0 ring-2 ring-cyan-400/40">
+          SS
+        </div>
+        <div class="truncate">
+          <div class="font-bold text-white text-sm sm:text-base leading-tight truncate">Shubham Sir</div>
+          <div class="text-[11px] text-cyan-300 font-medium leading-tight truncate">Official CS Trust Hub</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation (7 Pages) -->
+      <nav class="hidden lg:flex items-center gap-1 text-xs font-semibold text-slate-300">
+        <a href="#courses" data-route="courses" class="nav-link px-3 py-2 rounded-lg hover:text-white hover:bg-white/5 transition-colors">Courses</a>
+        <a href="#test-series" data-route="test-series" class="nav-link px-3 py-2 rounded-lg hover:text-white hover:bg-white/5 transition-colors">Test Series</a>
+        <a href="#books" data-route="books" class="nav-link px-3 py-2 rounded-lg hover:text-white hover:bg-white/5 transition-colors">Books</a>
+        <a href="#official-links" data-route="official-links" class="nav-link px-3 py-2 rounded-lg hover:text-white hover:bg-white/5 transition-colors">Official Links</a>
+        <a href="#updates" data-route="updates" class="nav-link px-3 py-2 rounded-lg hover:text-white hover:bg-white/5 transition-colors">Updates &amp; FAQ</a>
+        <a href="#profile" data-route="profile" class="nav-link px-3 py-2 rounded-lg hover:text-white hover:bg-white/5 transition-colors">Profile</a>
+        <a href="#contact" data-route="contact" class="nav-link px-3 py-2 rounded-lg hover:text-white hover:bg-white/5 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right CTA + Mobile Menu Toggle -->
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://t.me/shubhamsir_CS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 text-xs font-extrabold transition-colors shadow-sm">
+          <i data-lucide="send" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">Free PDFs (Telegram)</span>
+          <span class="sm:hidden">Telegram</span>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-xl bg-white/10 hover:bg-white/15 text-white">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-800 bg-slate-950 px-4 py-3">
+      <div class="grid grid-cols-2 gap-1.5 text-xs font-semibold text-slate-200">
+        <a href="#home" data-route="home" class="nav-link px-3 py-2.5 rounded-lg hover:bg-white/10">🏠 Home</a>
+        <a href="#courses" data-route="courses" class="nav-link px-3 py-2.5 rounded-lg hover:bg-white/10">🎓 Courses</a>
+        <a href="#test-series" data-route="test-series" class="nav-link px-3 py-2.5 rounded-lg hover:bg-white/10">📝 Test Series</a>
+        <a href="#books" data-route="books" class="nav-link px-3 py-2.5 rounded-lg hover:bg-white/10">📚 Books</a>
+        <a href="#official-links" data-route="official-links" class="nav-link px-3 py-2.5 rounded-lg hover:bg-white/10">🔗 Official Links</a>
+        <a href="#updates" data-route="updates" class="nav-link px-3 py-2.5 rounded-lg hover:bg-white/10">📅 Updates &amp; FAQ</a>
+        <a href="#profile" data-route="profile" class="nav-link px-3 py-2.5 rounded-lg hover:bg-white/10">👤 Profile</a>
+        <a href="#contact" data-route="contact" class="nav-link px-3 py-2.5 rounded-lg hover:bg-white/10">📞 Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE 1: HOME ==================== -->
+  <main id="page-home" class="page-view active flex-1">
+    <!-- Hero -->
+    <section class="hero-bg circuit-grid text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-400/15 border border-cyan-400/30 text-cyan-300 text-xs font-bold mb-5">
+              <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+              <span>Doubt Destroyer of Computer Science • Since 2013</span>
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+              Master Computer Science with <span class="text-cyan-400">Shubham Sir</span>
+            </h1>
+            <p class="mt-4 text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+              BPSC TRE 4.0, Bihar STET, DSSSB TGT/PGT, EMRS, UGC NET CS &amp; Rajasthan Computer Instructor — verified <strong class="text-white">Kautilya App Courses, Bilingual Test Series &amp; Published Books</strong> ek hi official trust hub par.
+            </p>
+
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href="https://t.me/shubhamsir_CS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 text-sm font-extrabold transition-colors shadow-lg">
+                <i data-lucide="send" class="w-4 h-4"></i> Free PDFs &amp; Updates — Join Telegram
+              </a>
+              <button type="button" data-route="courses" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-sm font-extrabold transition-colors">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i> Explore Official Courses
+              </button>
+              <button type="button" data-route="official-links" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 text-sm font-bold transition-colors">
+                <i data-lucide="link-2" class="w-4 h-4"></i> Verified Links Hub
+              </button>
+            </div>
+          </div>
+
+          <!-- Educator Profile & 4 Stat Tiles -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-slate-900/80 border border-slate-700/80 backdrop-blur p-6 shadow-2xl">
+              <div class="flex items-center gap-4 pb-5 border-b border-slate-800">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400 via-blue-500 to-indigo-600 flex items-center justify-center text-white font-extrabold text-2xl shrink-0 shadow-lg">
+                  SS
+                </div>
+                <div>
+                  <div class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-bold mb-1">
+                    <i data-lucide="badge-check" class="w-3.5 h-3.5"></i> Verified Educator
+                  </div>
+                  <h2 class="font-bold text-white text-lg leading-tight">Shubham Swarnkar (Shubham Sir)</h2>
+                  <p class="text-xs text-slate-400 mt-0.5">Govt. Basic Computer Instructor (Raj.) &amp; Senior CS Faculty, Kautilya Classes</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-3 mt-5">
+                <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5">
+                  <div class="text-xl font-extrabold text-amber-400">13+ Yrs</div>
+                  <div class="text-[11px] text-slate-300 mt-0.5">CS Teaching (BCA, MCA)</div>
+                </div>
+                <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5">
+                  <div class="text-xl font-extrabold text-cyan-300">9,000+</div>
+                  <div class="text-[11px] text-slate-300 mt-0.5">MCQs Bestseller Book</div>
+                </div>
+                <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5">
+                  <div class="text-xl font-extrabold text-emerald-300">9.5L+</div>
+                  <div class="text-[11px] text-slate-300 mt-0.5">Kautilya YT Family</div>
+                </div>
+                <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5">
+                  <div class="text-xl font-extrabold text-white">13.7K+</div>
+                  <div class="text-[11px] text-slate-300 mt-0.5">Personal YT (@whoshubhamsir)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scam Protection Notice -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 -mt-6 relative z-10">
+      <div class="rounded-2xl bg-emerald-900 text-white p-5 sm:p-6 shadow-lg border border-emerald-700/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center shrink-0">
+            <i data-lucide="shield-alert" class="w-5 h-5 text-emerald-300"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm sm:text-base text-emerald-200">Sirf Verified Official Platforms Se Hi Kharidein</h3>
+            <p class="text-xs sm:text-sm text-emerald-100/90 mt-0.5">
+              Courses aur Test Series sirf <strong>Kautilya Classes App</strong> par, aur Books sirf <strong>Pindel Readers Publication, Amazon &amp; Flipkart</strong> ke verified links se hi purchase karein.
+            </p>
+          </div>
+        </div>
+        <button type="button" data-route="official-links" class="px-4 py-2 rounded-xl bg-white text-emerald-950 text-xs font-extrabold hover:bg-emerald-50 shrink-0 transition-colors">
+          View Official Links →
+        </button>
+      </div>
+    </section>
+
+    <!-- 3-Card Category Overview -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Explore by Category</h2>
+        <p class="text-sm text-slate-600 mt-1.5">Har section ke liye alag dedicated page — Courses, Test Series aur Books aasaani se compare karein.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 card-lift shadow-sm flex flex-col">
+          <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center mb-4">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-extrabold text-lg text-slate-900">Official CS Courses</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">
+            6 Bilingual Live + Recorded batches — BPSC TRE 4.0, CS Mahapack, DSSSB TGT, EMRS, Rajasthan Instructor &amp; UGC NET CS.
+          </p>
+          <button type="button" data-route="courses" class="mt-5 w-full py-2.5 rounded-xl bg-slate-900 hover:bg-blue-700 text-white text-xs font-bold transition-colors">
+            Open Courses Page (6 Batches) →
+          </button>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 card-lift shadow-sm flex flex-col">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
+            <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-extrabold text-lg text-slate-900">Bilingual Test Series</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">
+            Bihar TRE 4.0 (30 Tests / 3,000 Qs), DSSSB CS (30 Tests) &amp; UGC NET Paper-2 CBT Mocks + Free 10-MCQ Mini Quiz.
+          </p>
+          <button type="button" data-route="test-series" class="mt-5 w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors">
+            Open Test Series &amp; Quiz →
+          </button>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 card-lift shadow-sm flex flex-col">
+          <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center mb-4">
+            <i data-lucide="book-open" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-extrabold text-lg text-slate-900">Published CS Books</h3>
+          <p class="text-sm text-slate-600 mt-2 flex-1">
+            9,000+ MCQs Solved Papers, NCERT सार संग्रह (Class 11–12), BPSC TRE Practice Book, UPPCL TG-2 &amp; Model Papers.
+          </p>
+          <button type="button" data-route="books" class="mt-5 w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-extrabold transition-colors">
+            Open Books Store (6 Books) →
+          </button>
+        </div>
+      </div>
+
+      <!-- Free Resource Banner -->
+      <div class="mt-10 rounded-3xl bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold mb-2">Free Study Resource</span>
+          <h3 class="text-xl sm:text-2xl font-extrabold">Top 50 CS Important PYQs &amp; Daily Mission 407 PDFs</h3>
+          <p class="text-sm text-slate-300 mt-1.5 max-w-2xl">
+            Har roz 6:30 PM LIVE class ke Smartboard Panel PDF aur A4 Printable Notes free me Telegram channel par paayein.
+          </p>
+        </div>
+        <a href="https://t.me/shubhamsir_CS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 text-sm font-extrabold shrink-0 transition-colors">
+          <i data-lucide="download" class="w-4 h-4"></i> Join @shubhamsir_CS
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PAGE 2: COURSES ==================== -->
+  <section id="page-courses" class="page-view flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-slate-200">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Kautilya Classes Official Batches</span>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Computer Science Courses</h1>
+        <p class="text-sm text-slate-600 mt-1">Bilingual (Hindi + English) Live + Recorded courses with E-Notes &amp; Panel PDFs.</p>
+      </div>
+      <div id="courseFilterTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button type="button" data-cfilter="all" class="cfilter-btn px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-900 text-white">All Batches (6)</button>
+        <button type="button" data-cfilter="bihar" class="cfilter-btn px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">Bihar STET / TRE 4.0</button>
+        <button type="button" data-cfilter="dsssb" class="cfilter-btn px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">DSSSB / EMRS</button>
+        <button type="button" data-cfilter="raj" class="cfilter-btn px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">Rajasthan Instructor</button>
+        <button type="button" data-cfilter="ugc" class="cfilter-btn px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">UGC NET CS</button>
+      </div>
+    </div>
+
+    <div id="coursesGrid" class="mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+    <!-- Free Demo Playlists -->
+    <div class="mt-12 bg-white rounded-2xl border border-slate-200 p-6">
+      <h2 class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
+        <i data-lucide="youtube" class="w-5 h-5 text-red-600"></i> Free Demo Playlists on YouTube
+      </h2>
+      <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a href="https://www.youtube.com/@whoshubhamsir" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl border border-slate-200 hover:border-red-300 hover:bg-red-50/40 transition-colors">
+          <div class="text-xs font-bold text-red-600">@whoshubhamsir • 263+ Videos</div>
+          <div class="font-bold text-slate-900 text-sm mt-1">COA, Python, DBMS &amp; Networking Concepts</div>
+        </a>
+        <a href="https://www.youtube.com/@whoshubhamsir" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl border border-slate-200 hover:border-red-300 hover:bg-red-50/40 transition-colors">
+          <div class="text-xs font-bold text-red-600">Kautilya Technical Classes</div>
+          <div class="font-bold text-slate-900 text-sm mt-1">BPSC TRE 4.0 &amp; STET Top 200 PYQs Marathons</div>
+        </a>
+        <a href="https://www.youtube.com/@whoshubhamsir" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl border border-slate-200 hover:border-red-300 hover:bg-red-50/40 transition-colors">
+          <div class="text-xs font-bold text-red-600">Exam Strategy &amp; Revision</div>
+          <div class="font-bold text-slate-900 text-sm mt-1">DSSSB Antim Prahar &amp; HTET 30-Day Strategy</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 3: TEST SERIES ==================== -->
+  <section id="page-test-series" class="page-view flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-10">
+    <div class="pb-6 border-b border-slate-200">
+      <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">CBT Interface • All-India Rank • Bilingual Solutions</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Computer Science Test Series</h1>
+      <p class="text-sm text-slate-600 mt-1">Exam-level bilingual mock tests with step-by-step explanations on Kautilya Classes App.</p>
+    </div>
+
+    <div id="testsGrid" class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+
+    <!-- Comparison Table -->
+    <div class="mt-10 bg-white rounded-2xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 bg-slate-50 font-extrabold text-slate-900 text-sm">
+        Test Series Quick Comparison
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs sm:text-sm">
+          <thead class="bg-slate-50 text-slate-600 border-b border-slate-200">
+            <tr>
+              <th class="px-5 py-3 font-bold">Test Series</th>
+              <th class="px-5 py-3 font-bold">Code</th>
+              <th class="px-5 py-3 font-bold">Pattern / Volume</th>
+              <th class="px-5 py-3 font-bold">Fee</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100 text-slate-700">
+            <tr>
+              <td class="px-5 py-3 font-semibold text-slate-900">Bihar TRE 4.0 CS Test Series</td>
+              <td class="px-5 py-3 font-mono font-bold text-blue-700">3048</td>
+              <td class="px-5 py-3">30 Tests • 3,000 Qs (10 CS Minor + 10 GS Minor + 5 Half + 5 Full)</td>
+              <td class="px-5 py-3 font-extrabold text-emerald-700">₹121</td>
+            </tr>
+            <tr>
+              <td class="px-5 py-3 font-semibold text-slate-900">DSSSB CS Test Series</td>
+              <td class="px-5 py-3 font-mono font-bold text-blue-700">3025</td>
+              <td class="px-5 py-3">30 Tests (20 Minor + 10 Full Major)</td>
+              <td class="px-5 py-3 font-extrabold text-emerald-700">₹121</td>
+            </tr>
+            <tr>
+              <td class="px-5 py-3 font-semibold text-slate-900">UGC NET CS Paper-2 Test Series</td>
+              <td class="px-5 py-3 font-mono font-bold text-amber-700">NEW</td>
+              <td class="px-5 py-3">NTA Pattern Unit-wise + Full Mocks (Units 2–10)</td>
+              <td class="px-5 py-3 font-bold text-slate-900">Launch Offer</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Interactive Free 10-MCQ CS Mini Quiz -->
+    <div class="mt-10 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-200 text-[11px] font-bold">Free Practice</span>
+          <h2 class="text-lg font-extrabold text-slate-900 mt-1">Free 10-MCQ Computer Science Mini Quiz</h2>
+        </div>
+        <div class="flex items-center gap-3">
+          <span id="quizScoreBadge" class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-xs font-bold">Score: 0 / 10</span>
+          <button id="resetQuizBtn" type="button" class="px-3 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-bold">Restart Quiz</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="mt-5 space-y-4"></div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 4: BOOKS ==================== -->
+  <section id="page-books" class="page-view flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-10">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-slate-200">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Pindel Readers Publication &amp; Kautilya Publications</span>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Published Computer Science Books</h1>
+        <p class="text-sm text-slate-600 mt-1">Direct verified links for <strong>Amazon, Flipkart &amp; Pindel Readers</strong> (Free delivery on ₹500+ orders at PRP).</p>
+      </div>
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs font-bold">
+        <i data-lucide="phone" class="w-4 h-4"></i> Book Order Helpline: +91 96109 91981
+      </div>
+    </div>
+
+    <div id="booksGrid" class="mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- ==================== PAGE 5: OFFICIAL LINKS ==================== -->
+  <section id="page-official-links" class="page-view flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10">
+    <div class="pb-6 border-b border-slate-200">
+      <span class="text-xs font-bold uppercase tracking-wider text-cyan-700">100% Verified Directory</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Official Links Hub</h1>
+      <p class="text-sm text-slate-600 mt-1">Saare official app portals, book stores aur social channels ek hi verified page par.</p>
+    </div>
+
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5">
+        <h2 class="font-extrabold text-slate-900 text-base flex items-center gap-2 mb-3">
+          <i data-lucide="smartphone" class="w-5 h-5 text-blue-700"></i> Courses &amp; Test Series Portal
+        </h2>
+        <div class="space-y-2.5 text-sm">
+          <a href="https://kautilyaalpje.classx.co.in" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 font-semibold text-slate-800">
+            <span>Kautilya Classes Web Portal</span>
+            <i data-lucide="external-link" class="w-4 h-4 text-blue-700"></i>
+          </a>
+          <a href="https://play.google.com/store/search?q=Kautilya+Classes&c=apps" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 font-semibold text-slate-800">
+            <span>Kautilya Classes Android App (Play Store)</span>
+            <i data-lucide="external-link" class="w-4 h-4 text-blue-700"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-5">
+        <h2 class="font-extrabold text-slate-900 text-base flex items-center gap-2 mb-3">
+          <i data-lucide="shopping-bag" class="w-5 h-5 text-amber-600"></i> Official Book Stores
+        </h2>
+        <div class="space-y-2.5 text-sm">
+          <a href="https://pindelreaders.com" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 font-semibold text-emerald-900">
+            <span>Pindel Readers Publication (PRP Official)</span>
+            <i data-lucide="external-link" class="w-4 h-4 text-emerald-700"></i>
+          </a>
+          <a href="https://www.amazon.in/s?k=Shubham+Swarnkar+Computer+Science+Book" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 font-semibold text-amber-950">
+            <span>Amazon India — Shubham Sir Books</span>
+            <i data-lucide="external-link" class="w-4 h-4 text-amber-700"></i>
+          </a>
+          <a href="https://www.flipkart.com/search?q=Shubham+Swarnkar+Computer+Science+Book" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-blue-50 hover:bg-blue-100 border border-blue-200 font-semibold text-blue-900">
+            <span>Flipkart — Shubham Sir Books</span>
+            <i data-lucide="external-link" class="w-4 h-4 text-blue-700"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 md:col-span-2">
+        <h2 class="font-extrabold text-slate-900 text-base flex items-center gap-2 mb-3">
+          <i data-lucide="globe" class="w-5 h-5 text-cyan-600"></i> Official Social &amp; YouTube Channels
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+          <a href="https://t.me/shubhamsir_CS" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-sky-50 hover:bg-sky-100 border border-sky-200 font-bold text-sky-900 flex items-center gap-2">
+            <i data-lucide="send" class="w-4 h-4 text-sky-600"></i> Telegram (@shubhamsir_CS)
+          </a>
+          <a href="https://www.youtube.com/@whoshubhamsir" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-red-50 hover:bg-red-100 border border-red-200 font-bold text-red-900 flex items-center gap-2">
+            <i data-lucide="youtube" class="w-4 h-4 text-red-600"></i> YouTube (@whoshubhamsir)
+          </a>
+          <a href="https://www.instagram.com/whoshubhamsir/" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-pink-50 hover:bg-pink-100 border border-pink-200 font-bold text-pink-900 flex items-center gap-2">
+            <i data-lucide="instagram" class="w-4 h-4 text-pink-600"></i> Instagram (@whoshubhamsir)
+          </a>
+          <a href="https://www.linkedin.com/in/whoshubhamsir" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-blue-50 hover:bg-blue-100 border border-blue-200 font-bold text-blue-900 flex items-center gap-2">
+            <i data-lucide="linkedin" class="w-4 h-4 text-blue-700"></i> LinkedIn Profile
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 6: UPDATES & FAQ ==================== -->
+  <section id="page-updates" class="page-view flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10">
+    <div class="pb-6 border-b border-slate-200">
+      <span class="text-xs font-bold uppercase tracking-wider text-blue-700">2026–2027 Roadmap &amp; Help</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Exam Updates &amp; Student FAQ</h1>
+    </div>
+
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="text-xs font-bold text-cyan-700">Ongoing • 6:30 PM Daily LIVE</div>
+        <h3 class="font-bold text-slate-900 mt-1">BPSC TRE 4.0 Mission 407 Phase-2</h3>
+        <p class="text-xs text-slate-600 mt-1.5">Mon–Thu Mixed Practice (30 unique bilingual MCQs), Friday Numerical/Code Output Special, Saturday Power Revision.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="text-xs font-bold text-amber-700">Launched 16 Dec 2026</div>
+        <h3 class="font-bold text-slate-900 mt-1">NCERT सार संग्रह + UGC NET CS Batch</h3>
+        <p class="text-xs text-slate-600 mt-1.5">Class 11–12 CS+IP Bilingual Theory Book live hai; UGC NET CS Paper-2 live classes 1 Jan 2027 se start hongi.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="text-xs font-bold text-emerald-700">Target 2026–2027</div>
+        <h3 class="font-bold text-slate-900 mt-1">DSSSB TGT, HTET &amp; Rajasthan IT</h3>
+        <p class="text-xs text-slate-600 mt-1.5">DSSSB Post Code 41/26, HTET Level-3 PGT CS, aur Rajasthan IA / Programmer ke liye dedicated batches &amp; test series.</p>
+      </div>
+    </div>
+
+    <div class="mt-8 space-y-3" id="faqList">
+      <details class="bg-white rounded-2xl border border-slate-200 p-5" open>
+        <summary class="font-bold text-slate-900 text-sm cursor-pointer">Kautilya App me course code (1983, 2049, 3048) kaise search karein?</summary>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2">Kautilya Classes App open karein → Search bar me exact batch ya test series code (jaise <strong>1983</strong> ya <strong>2049</strong>) type karein, ya is website ke direct link par click karein.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5">
+        <summary class="font-bold text-slate-900 text-sm cursor-pointer">Books par Free Delivery kab milti hai?</summary>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2">Pindel Readers Publication (`pindelreaders.com`) par ₹500+ ke orders (jaise NCERT Theory + 9000+ MCQs Combo ₹541) par free delivery milti hai.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5">
+        <summary class="font-bold text-slate-900 text-sm cursor-pointer">Kya courses aur books Hindi aur English dono medium me hain?</summary>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2">Haan, saare core batches, test series, aur specialist CS books 100% <strong>Bilingual (Hindi + English)</strong> format me hain.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 7: PROFILE ==================== -->
+  <section id="page-profile" class="page-view flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10">
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5 pb-6 border-b border-slate-100">
+        <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-800 flex items-center justify-center text-white font-extrabold text-3xl shrink-0">
+          SS
+        </div>
+        <div>
+          <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
+            Verified Educator &amp; Author
+          </span>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Shubham Swarnkar (Shubham Sir)</h1>
+          <p class="text-sm text-slate-600 mt-1">BCA, MCA • Govt. Basic Computer Instructor (Govt. of Rajasthan) • Senior CS Faculty at Kautilya Classes, Jodhpur</p>
+        </div>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-700 leading-relaxed">
+        <div>
+          <h2 class="font-extrabold text-slate-900 text-base mb-2">About &amp; Teaching Philosophy</h2>
+          <p>
+            2013 se Computer Science teaching me active, Shubham Sir ko complex CS topics (COA, OS, DBMS, Networking, Python, C/C++, Data Structures) ko simple bilingual bhasha me samjhane ke liye <strong>"Doubt Destroyer of Computer Science"</strong> ke naam se jana jata hai.
+          </p>
+          <p class="mt-3">
+            Unhone BPSC TRE, Bihar STET, DSSSB, HTET, EMRS, KVS/NVS, UGC NET CS aur Rajasthan IT exams ke liye lakhon students ko guide kiya hai aur Pindel Readers Publication ke saath kai bestselling bilingual CS books likhi hain.
+          </p>
+        </div>
+        <div class="space-y-3">
+          <h2 class="font-extrabold text-slate-900 text-base">Key Milestones</h2>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-xs font-bold text-blue-700">2023 – Present</div>
+            <div class="font-bold text-slate-900">Basic Computer Instructor — Govt. of Rajasthan</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-xs font-bold text-blue-700">Senior CS Faculty</div>
+            <div class="font-bold text-slate-900">Kautilya Classes / Kautilya Technical Classes, Jodhpur</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-xs font-bold text-blue-700">Author &amp; Ex-Unacademy Educator</div>
+            <div class="font-bold text-slate-900">6+ Competitive Computer Science Books (PRP &amp; Kautilya Pub.)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 8: CONTACT ==================== -->
+  <section id="page-contact" class="page-view flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10">
+    <div class="pb-6 border-b border-slate-200">
+      <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Support &amp; Enquiries (10:00 AM – 6:00 PM)</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Contact &amp; Helplines</h1>
+    </div>
+
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-4 text-sm">
+        <h2 class="font-extrabold text-slate-900 text-base">Official Helplines &amp; Office</h2>
+        <div class="flex items-start gap-3">
+          <i data-lucide="phone-call" class="w-4 h-4 text-blue-700 mt-1 shrink-0"></i>
+          <div>
+            <div class="font-bold text-slate-900">Course &amp; App Helpline</div>
+            <a href="tel:+917665625262" class="text-blue-700 font-semibold">+91 76656 25262</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <i data-lucide="book-open" class="w-4 h-4 text-amber-600 mt-1 shrink-0"></i>
+          <div>
+            <div class="font-bold text-slate-900">Book Order Helpline</div>
+            <a href="tel:+919610991981" class="text-blue-700 font-semibold">+91 96109 91981</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <i data-lucide="mail" class="w-4 h-4 text-emerald-600 mt-1 shrink-0"></i>
+          <div>
+            <div class="font-bold text-slate-900">Direct Email</div>
+            <a href="mailto:s04shubham@gmail.com" class="text-blue-700 font-semibold">s04shubham@gmail.com</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <i data-lucide="map-pin" class="w-4 h-4 text-slate-600 mt-1 shrink-0"></i>
+          <div>
+            <div class="font-bold text-slate-900">Head Office Address</div>
+            <p class="text-slate-600 text-xs mt-0.5">Neelkanth Tower, Bhaskar Circle, Ratanada, Jodhpur, Rajasthan — 342011</p>
+          </div>
+        </div>
+      </div>
+
+      <form id="contactForm" class="bg-white rounded-2xl border border-slate-200 p-6 space-y-3.5">
+        <h2 class="font-extrabold text-slate-900 text-base">Send a Quick Message</h2>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Your Name</label>
+          <input id="cName" type="text" required placeholder="e.g. Rahul Sharma" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Target Exam</label>
+          <input id="cExam" type="text" placeholder="e.g. BPSC TRE 4.0 / DSSSB / UGC NET" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Message / Query</label>
+          <textarea id="cMsg" rows="3" required placeholder="Apna doubt ya book/course enquiry likhein..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-blue-700 text-white text-sm font-bold transition-colors">
+          Send via Email
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Dark Footer -->
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-9">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm">
+        <div>
+          <div class="font-extrabold text-white text-base">Shubham Sir • Official CS Trust Hub</div>
+          <p class="text-slate-400 mt-1.5 leading-relaxed">
+            Neelkanth Tower, Bhaskar Circle, Ratanada, Jodhpur, Rajasthan — 342011
+          </p>
+        </div>
+        <div>
+          <div class="font-bold text-white mb-2">Support Helplines</div>
+          <div class="space-y-1 text-slate-400">
+            <div>Course Helpline: <a href="tel:+917665625262" class="text-cyan-300 hover:underline">+91 76656 25262</a></div>
+            <div>Book Order: <a href="tel:+919610991981" class="text-cyan-300 hover:underline">+91 96109 91981</a></div>
+            <div>Email: <a href="mailto:s04shubham@gmail.com" class="text-cyan-300 hover:underline">s04shubham@gmail.com</a></div>
+          </div>
+        </div>
+        <div>
+          <div class="font-bold text-white mb-2">Quick Navigation</div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-route="courses" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-xs">Courses</button>
+            <button type="button" data-route="test-series" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-xs">Test Series</button>
+            <button type="button" data-route="books" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-xs">Books</button>
+            <button type="button" data-route="official-links" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-xs">Official Links</button>
+            <button type="button" data-route="contact" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-xs">Contact</button>
+          </div>
+        </div>
+      </div>
+      <div class="mt-7 pt-5 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <span>© 2026 Shubham Swarnkar (Shubham Sir). All Rights Reserved.</span>
+        <button id="openAdminBtn" type="button" class="inline-flex items-center gap-1.5 text-slate-400 hover:text-cyan-300 font-semibold transition-colors">
+          <i data-lucide="settings-2" class="w-3.5 h-3.5"></i> Admin: Manage Links &amp; Export HTML
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Admin Link Manager Modal -->
+  <div id="adminModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-white rounded-2xl shadow-2xl w-full max-w-4xl max-h-[90vh] flex flex-col overflow-hidden border border-slate-200">
+      <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between gap-3 bg-slate-50">
+        <div>
+          <h2 class="font-bold text-slate-900 text-base">Manage All Courses, Test Series &amp; Books Links</h2>
+          <p class="text-xs text-slate-500 mt-0.5">Exact Amazon, Flipkart, Kautilya App ya PRP URLs paste karein → <strong>Download Updated index.html</strong> karke GitHub par upload kar dein.</p>
+        </div>
+        <button id="closeAdminBtn" type="button" class="p-2 rounded-xl hover:bg-slate-200 text-slate-600">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="px-5 py-3 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2 bg-white">
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="addItemBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold">
+            <i data-lucide="plus" class="w-4 h-4"></i> Add Item
+          </button>
+          <button id="resetDataBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i> Reset Defaults
+          </button>
+        </div>
+        <button id="downloadHtmlBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">
+          <i data-lucide="download" class="w-4 h-4"></i> Download Updated index.html
+        </button>
+      </div>
+      <div id="adminList" class="flex-1 overflow-y-auto p-5 space-y-4 bg-slate-50"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold shadow-xl flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toastText">Done!</span>
+  </div>
+
+  <script>
+    // /* __SITE_DATA_START__ */
+    const DEFAULT_DATA = {
+      courses: [
+        {
+          id: "c-1983",
+          category: "bihar",
+          title: "STET / TRE 4.0 Computer Science Batch",
+          code: "1983",
+          badge: "Live + Recorded • 6 Units",
+          medium: "Bilingual (Hindi + English)",
+          price: "₹549",
+          mrp: "₹3,200",
+          discount: "83% OFF",
+          url: "https://kautilyaalpje.classx.co.in"
+        },
+        {
+          id: "c-2049",
+          category: "bihar",
+          title: "Computer Science MAHAPACK (All Exams)",
+          code: "2049",
+          badge: "Best Value • All-in-One",
+          medium: "Bilingual • Free Test Series Included",
+          price: "₹640",
+          mrp: "",
+          discount: "All CS Exams",
+          url: "https://kautilyaalpje.classx.co.in"
+        },
+        {
+          id: "c-1984",
+          category: "dsssb",
+          title: "DSSSB TGT Computer Science Batch",
+          code: "1984",
+          badge: "Post Code 41/26 • Live + Recorded",
+          medium: "Bilingual (Hindi + English)",
+          price: "Check App",
+          mrp: "",
+          discount: "4 Units",
+          url: "https://kautilyaalpje.classx.co.in"
+        },
+        {
+          id: "c-1870",
+          category: "dsssb",
+          title: "EMRS TGT & PGT Tier-2 Live Batch",
+          code: "1870",
+          badge: "Tier-2 Special • Live + Recorded",
+          medium: "Bilingual (Hindi + English)",
+          price: "₹480",
+          mrp: "₹2,400",
+          discount: "80% OFF",
+          url: "https://kautilyaalpje.classx.co.in"
+        },
+        {
+          id: "c-2193",
+          category: "raj",
+          title: "Basic Instructor Complete Course (VOD)",
+          code: "2193",
+          badge: "Recorded VOD • Self-Paced",
+          medium: "Bilingual (Hindi + English)",
+          price: "Check App",
+          mrp: "",
+          discount: "3 Units",
+          url: "https://kautilyaalpje.classx.co.in"
+        },
+        {
+          id: "c-ugc",
+          category: "ugc",
+          title: "UGC NET CS Core Batch (Paper-2)",
+          code: "NEW LAUNCH",
+          badge: "Classes Start 1 Jan 2027",
+          medium: "Bilingual • Free NTA Test Series",
+          price: "Launch Offer",
+          mrp: "",
+          discount: "Units 2–10",
+          url: "https://kautilyaalpje.classx.co.in"
+        }
+      ],
+      tests: [
+        {
+          id: "t-3048",
+          title: "Bihar TRE 4.0 Computer Science Test Series",
+          code: "3048",
+          subtitle: "30 Tests • 3,000 Unique Bilingual Qs",
+          details: "10 CS Minor + 10 GS/Lang Minor + 5 Half-Major + 5 Full-Major",
+          price: "₹121",
+          url: "https://kautilyaalpje.classx.co.in"
+        },
+        {
+          id: "t-3025",
+          title: "DSSSB Computer Science Test Series",
+          code: "3025",
+          subtitle: "30 Tests (20 Minor + 10 Full Major)",
+          details: "Complete DSSSB TGT CS (Post Code 41/26) CBT Pattern",
+          price: "₹121",
+          url: "https://kautilyaalpje.classx.co.in"
+        },
+        {
+          id: "t-ugc",
+          title: "UGC NET CS Paper-2 Standalone Test Series",
+          code: "LAUNCHED 16 DEC",
+          subtitle: "NTA Pattern Unit + Full Mocks",
+          details: "Units 2–10 Bilingual Mocks with 15-Day Launch Offer",
+          price: "Launch Offer",
+          url: "https://kautilyaalpje.classx.co.in"
+        }
+      ],
+      books: [
+        {
+          id: "b-9000",
+          title: "Computer Science Objective Solved Papers (9,000+ MCQs)",
+          publisher: "Pindel Readers Publication",
+          meta: "672 Pages • Bilingual • ~100 All-India Papers",
+          isbn: "9788198586506",
+          price: "₹300",
+          mrp: "₹425",
+          badge: "Bestseller",
+          coverTone: "from-blue-900 to-indigo-950",
+          amazon: "",
+          flipkart: "",
+          prp: "https://pindelreaders.com"
+        },
+        {
+          id: "b-ncert",
+          title: "NCERT सार संग्रह: CS & IP (Class 11–12)",
+          publisher: "Pindel Readers Publication",
+          meta: "~255 Pages • 22 Chapters • Bilingual Theory",
+          isbn: "PRP 2026 Ed.",
+          price: "₹270",
+          mrp: "",
+          badge: "New Launch",
+          coverTone: "from-slate-900 to-cyan-950",
+          amazon: "",
+          flipkart: "",
+          prp: "https://pindelreaders.com"
+        },
+        {
+          id: "b-tre",
+          title: "BPSC TRE 4.0 / STET Practice Book (Part-II)",
+          publisher: "Pindel Readers Publication",
+          meta: "384 Pages • Bilingual Chapter-wise PYQs",
+          isbn: "9788198586575",
+          price: "₹225",
+          mrp: "₹300",
+          badge: "25% OFF",
+          coverTone: "from-emerald-900 to-slate-900",
+          amazon: "",
+          flipkart: "",
+          prp: "https://pindelreaders.com"
+        },
+        {
+          id: "b-uppcl",
+          title: "UPPCL TG-2 & BSPHCL Technician Computer Science",
+          publisher: "Pindel Readers Publication",
+          meta: "472 Pages • Hindi Theory + PYQs",
+          isbn: "9788197251948",
+          price: "₹200",
+          mrp: "₹300",
+          badge: "33% OFF",
+          coverTone: "from-amber-800 to-slate-900",
+          amazon: "",
+          flipkart: "",
+          prp: "https://pindelreaders.com"
+        },
+        {
+          id: "b-kautilya-obj",
+          title: "Computer Science Objective Book (Detailed Solution)",
+          publisher: "Kautilya Publications",
+          meta: "Objective Question Bank • Detailed Explanations",
+          isbn: "Kautilya Pub.",
+          price: "Check Store",
+          mrp: "",
+          badge: "Verified",
+          coverTone: "from-indigo-900 to-slate-900",
+          amazon: "",
+          flipkart: "",
+          prp: "https://pindelreaders.com"
+        },
+        {
+          id: "b-model",
+          title: "BPSC TRE 4.0 CS — 10 Full Length Model Papers",
+          publisher: "Pindel Readers Publication",
+          meta: "265 Pages • 1,500 Qs (150 Qs/Paper, OMR Sheets)",
+          isbn: "PRP 2026 Ed.",
+          price: "New Release",
+          mrp: "",
+          badge: "10 Model Papers",
+          coverTone: "from-rose-900 to-slate-900",
+          amazon: "",
+          flipkart: "",
+          prp: "https://pindelreaders.com"
+        }
+      ]
+    };
+    // /* __SITE_DATA_END__ */
+
+    const QUIZ_QUESTIONS = [
+      { q: "Which scheduling algorithm can cause starvation for low-priority processes?", opts: ["Round Robin", "Priority Scheduling", "FCFS", "SJF (Non-preemptive) with Aging"], ans: 1 },
+      { q: "What is the worst-case time complexity of Binary Search on a sorted array of n elements?", opts: ["O(1)", "O(n)", "O(log n)", "O(n log n)"], ans: 2 },
+      { q: "Which SQL clause is used to filter grouped records after GROUP BY?", opts: ["WHERE", "HAVING", "ORDER BY", "DISTINCT"], ans: 1 },
+      { q: "Which OSI layer is responsible for logical addressing (IP addresses) and routing?", opts: ["Data Link Layer", "Network Layer", "Transport Layer", "Session Layer"], ans: 1 },
+      { q: "What is the 2's complement representation of -5 in 4-bit binary?", opts: ["1011", "1101", "1010", "0101"], ans: 0 },
+      { q: "In Python, which data type is immutable?", opts: ["List", "Dictionary", "Set", "Tuple"], ans: 3 },
+      { q: "Which normal form removes transitive functional dependency?", opts: ["1NF", "2NF", "3NF", "UNF"], ans: 2 },
+      { q: "Which data structure works on the LIFO (Last In, First Out) principle?", opts: ["Queue", "Stack", "Linked List", "Heap"], ans: 1 },
+      { q: "In C++, which keyword is used to achieve runtime polymorphism?", opts: ["static", "inline", "virtual", "const"], ans: 2 },
+      { q: "Which protocol uses port 443 by default?", opts: ["HTTP", "FTP", "HTTPS", "SMTP"], ans: 2 }
+    ];
+
+    const STORAGE_KEY = "shubham_sir_multipage_v1";
+    let siteData = loadData();
+    let activeCourseFilter = "all";
+    let quizAnswers = {};
+    let toastTimer = null;
+
+    function loadData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.courses && parsed.tests && parsed.books) return parsed;
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_DATA));
+    }
+
+    function saveData() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(siteData)); } catch (e) {}
+    }
+
+    function esc(s) {
+      return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      document.getElementById("toastText").textContent = msg;
+      t.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add("hidden"), 2400);
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+      } else {
+        fallbackCopy(text, msg);
+      }
+    }
+
+    function fallbackCopy(text, msg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast(msg); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    // Multi-page Router
+    const VALID_ROUTES = ["home", "courses", "test-series", "books", "official-links", "updates", "profile", "contact"];
+    function navigate(route, updateHash = true) {
+      const target = VALID_ROUTES.includes(route) ? route : "home";
+      document.querySelectorAll(".page-view").forEach(el => el.classList.remove("active"));
+      const pageEl = document.getElementById("page-" + target);
+      if (pageEl) pageEl.classList.add("active");
+
+      document.querySelectorAll(".nav-link").forEach(a => {
+        a.classList.toggle("active-nav", a.dataset.route === target);
+      });
+
+      document.getElementById("mobileMenu").classList.add("hidden");
+      if (updateHash && window.location.hash !== "#" + target) {
+        history.replaceState(null, "", "#" + target);
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.addEventListener("click", (e) => {
+      const routeTrigger = e.target.closest("[data-route]");
+      if (routeTrigger) {
+        e.preventDefault();
+        navigate(routeTrigger.dataset.route);
+        return;
+      }
+      const copyBtn = e.target.closest("[data-copy-code]");
+      if (copyBtn) {
+        const code = copyBtn.dataset.copyCode;
+        copyText(code, `Code "${code}" copied! Kautilya App me search karein.`);
+      }
+    });
+
+    window.addEventListener("hashchange", () => {
+      const h = window.location.hash.replace("#", "");
+      navigate(h || "home", false);
+    });
+
+    document.getElementById("mobileMenuBtn").addEventListener("click", () => {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+    });
+
+    // Render Courses
+    function renderCourses() {
+      const grid = document.getElementById("coursesGrid");
+      const list = activeCourseFilter === "all"
+        ? siteData.courses
+        : siteData.courses.filter(c => c.category === activeCourseFilter);
+
+      grid.innerHTML = list.map(c => `
+        <article class="bg-white rounded-2xl border border-slate-200 border-t-4 border-t-blue-600 p-5 flex flex-col card-lift shadow-sm">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 text-[11px] font-bold">${esc(c.badge)}</span>
+            ${c.discount ? `<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-extrabold">${esc(c.discount)}</span>` : ""}
+          </div>
+          <h3 class="font-extrabold text-slate-900 text-base leading-snug">${esc(c.title)}</h3>
+          <p class="text-xs text-slate-500 mt-1.5 flex-1">${esc(c.medium)}</p>
+
+          <div class="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-lg font-extrabold text-slate-900">
+                ${esc(c.price)}
+                ${c.mrp ? `<span class="text-xs text-slate-400 line-through font-medium ml-1">${esc(c.mrp)}</span>` : ""}
+              </div>
+            </div>
+            <button type="button" data-copy-code="${esc(c.code)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-blue-50 text-slate-800 hover:text-blue-700 text-xs font-bold">
+              Code: ${esc(c.code)} <i data-lucide="copy" class="w-3 h-3"></i>
+            </button>
+          </div>
+
+          <a href="${esc(c.url || 'https://kautilyaalpje.classx.co.in')}" target="_blank" rel="noopener noreferrer" class="mt-3 btn-kautilya w-full py-2.5 rounded-xl text-xs font-bold inline-flex items-center justify-center gap-1.5 transition-colors">
+            <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> Enroll on Kautilya App
+          </a>
+        </article>
+      `).join("");
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById("courseFilterTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".cfilter-btn");
+      if (!btn) return;
+      activeCourseFilter = btn.dataset.cfilter;
+      document.querySelectorAll(".cfilter-btn").forEach(b => {
+        b.className = b.dataset.cfilter === activeCourseFilter
+          ? "cfilter-btn px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-900 text-white"
+          : "cfilter-btn px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50";
+      });
+      renderCourses();
+    });
+
+    // Render Test Series
+    function renderTests() {
+      const grid = document.getElementById("testsGrid");
+      grid.innerHTML = siteData.tests.map(t => `
+        <article class="bg-white rounded-2xl border border-slate-200 border-t-4 border-t-emerald-600 p-5 flex flex-col card-lift shadow-sm">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">Bilingual CBT</span>
+            <button type="button" data-copy-code="${esc(t.code)}" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-emerald-50 text-slate-700 text-[11px] font-bold">
+              Code: ${esc(t.code)} <i data-lucide="copy" class="w-3 h-3"></i>
+            </button>
+          </div>
+          <h3 class="font-extrabold text-slate-900 text-base">${esc(t.title)}</h3>
+          <p class="text-xs font-semibold text-emerald-700 mt-1">${esc(t.subtitle)}</p>
+          <p class="text-xs text-slate-600 mt-2 flex-1">${esc(t.details)}</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-lg font-extrabold text-slate-900">${esc(t.price)}</span>
+            <a href="${esc(t.url || 'https://kautilyaalpje.classx.co.in')}" target="_blank" rel="noopener noreferrer" class="btn-kautilya px-4 py-2 rounded-xl text-xs font-bold inline-flex items-center gap-1.5">
+              Join on App <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </article>
+      `).join("");
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // Render Quiz
+    function renderQuiz() {
+      const container = document.getElementById("quizContainer");
+      let score = 0;
+      QUIZ_QUESTIONS.forEach((item, idx) => {
+        if (quizAnswers[idx] === item.ans) score++;
+      });
+      document.getElementById("quizScoreBadge").textContent = `Score: ${score} / ${QUIZ_QUESTIONS.length}`;
+
+      container.innerHTML = QUIZ_QUESTIONS.map((item, idx) => {
+        const picked = quizAnswers[idx];
+        return `
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900 text-xs sm:text-sm">Q${idx + 1}. ${esc(item.q)}</div>
+            <div class="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${item.opts.map((opt, oIdx) => {
+                let cls = "bg-white border-slate-200 text-slate-700 hover:border-blue-400";
+                if (picked !== undefined) {
+                  if (oIdx === item.ans) cls = "bg-emerald-50 border-emerald-500 text-emerald-900 font-bold";
+                  else if (oIdx === picked) cls = "bg-red-50 border-red-400 text-red-900";
+                }
+                return `<button type="button" data-q="${idx}" data-o="${oIdx}" class="quiz-opt text-left px-3 py-2 rounded-lg border text-xs transition-colors ${cls}">${String.fromCharCode(65 + oIdx)}) ${esc(opt)}</button>`;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("quizContainer").addEventListener("click", (e) => {
+      const btn = e.target.closest(".quiz-opt");
+      if (!btn) return;
+      const qIdx = Number(btn.dataset.q);
+      if (quizAnswers[qIdx] !== undefined) return;
+      quizAnswers[qIdx] = Number(btn.dataset.o);
+      renderQuiz();
+    });
+
+    document.getElementById("resetQuizBtn").addEventListener("click", () => {
+      quizAnswers = {};
+      renderQuiz();
+    });
+
+    // Render Books (with polished visual covers — no blank placeholders)
+    function renderBooks() {
+      const grid = document.getElementById("booksGrid");
+      grid.innerHTML = siteData.books.map(b => {
+        const q = encodeURIComponent(b.title + " Shubham Swarnkar");
+        const amz = b.amazon || `https://www.amazon.in/s?k=${q}`;
+        const flp = b.flipkart || `https://www.flipkart.com/search?q=${q}`;
+        const prp = b.prp || "https://pindelreaders.com";
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col card-lift shadow-sm">
+            <div class="bg-gradient-to-br ${esc(b.coverTone || 'from-slate-900 to-blue-950')} p-5 text-white relative">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-extrabold uppercase">${esc(b.badge)}</span>
+                <span class="text-[10px] text-slate-300 font-mono">ISBN: ${esc(b.isbn)}</span>
+              </div>
+              <div class="font-extrabold text-base leading-snug">${esc(b.title)}</div>
+              <div class="text-[11px] text-cyan-200 mt-1.5 font-medium">${esc(b.publisher)} • By Shubham Swarnkar</div>
+            </div>
+
+            <div class="p-5 flex-1 flex flex-col">
+              <p class="text-xs text-slate-600 flex-1">${esc(b.meta)}</p>
+              <div class="mt-4 pt-3 border-t border-slate-100 flex items-baseline justify-between">
+                <div class="text-lg font-extrabold text-slate-900">
+                  ${esc(b.price)}
+                  ${b.mrp ? `<span class="text-xs text-slate-400 line-through font-medium ml-1">${esc(b.mrp)}</span>` : ""}
+                </div>
+                <span class="text-[11px] text-emerald-700 font-semibold">Verified Sellers</span>
+              </div>
+              <div class="mt-3 grid grid-cols-3 gap-2">
+                <a href="${esc(amz)}" target="_blank" rel="noopener noreferrer" class="btn-amazon py-2 rounded-xl text-xs font-bold text-center transition-colors">Amazon</a>
+                <a href="${esc(flp)}" target="_blank" rel="noopener noreferrer" class="btn-flipkart py-2 rounded-xl text-xs font-bold text-center transition-colors">Flipkart</a>
+                <a href="${esc(prp)}" target="_blank" rel="noopener noreferrer" class="btn-prp py-2 rounded-xl text-xs font-bold text-center transition-colors">PRP Site</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // Contact Form
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("cName").value.trim();
+      const exam = document.getElementById("cExam").value.trim();
+      const msg = document.getElementById("cMsg").value.trim();
+      const subject = encodeURIComponent(`Website Enquiry from ${name}${exam ? ' (' + exam + ')' : ''}`);
+      const body = encodeURIComponent(`Name: ${name}\nExam: ${exam}\n\nMessage:\n${msg}`);
+      window.location.href = `mailto:s04shubham@gmail.com?subject=${subject}&body=${body}`;
+      showToast("Opening your email app...");
+    });
+
+    // Admin Modal for Updating Links
+    const adminModal = document.getElementById("adminModal");
+    const adminList = document.getElementById("adminList");
+
+    function renderAdmin() {
+      const courseHtml = siteData.courses.map((c, i) => `
+        <div class="bg-white rounded-xl border border-slate-200 p-4">
+          <div class="text-xs font-bold text-blue-700 mb-2">Course #${i + 1} (Code: ${esc(c.code)})</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <input data-sec="courses" data-idx="${i}" data-key="title" value="${esc(c.title)}" class="adm-in px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold sm:col-span-2" />
+            <input data-sec="courses" data-idx="${i}" data-key="price" value="${esc(c.price)}" placeholder="Price" class="adm-in px-3 py-2 rounded-lg border border-slate-200 text-xs" />
+            <input data-sec="courses" data-idx="${i}" data-key="url" value="${esc(c.url)}" placeholder="Exact Kautilya App / Web Link" class="adm-in px-3 py-2 rounded-lg border border-slate-200 text-xs sm:col-span-3" />
+          </div>
+        </div>
+      `).join("");
+
+      const testHtml = siteData.tests.map((t, i) => `
+        <div class="bg-white rounded-xl border border-slate-200 p-4">
+          <div class="text-xs font-bold text-emerald-700 mb-2">Test Series #${i + 1} (Code: ${esc(t.code)})</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <input data-sec="tests" data-idx="${i}" data-key="title" value="${esc(t.title)}" class="adm-in px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold sm:col-span-2" />
+            <input data-sec="tests" data-idx="${i}" data-key="price" value="${esc(t.price)}" placeholder="Fee" class="adm-in px-3 py-2 rounded-lg border border-slate-200 text-xs" />
+            <input data-sec="tests" data-idx="${i}" data-key="url" value="${esc(t.url)}" placeholder="Exact Kautilya App Link" class="adm-in px-3 py-2 rounded-lg border border-slate-200 text-xs sm:col-span-3" />
+          </div>
+        </div>
+      `).join("");
+
+      const bookHtml = siteData.books.map((b, i) => `
+        <div class="bg-white rounded-xl border border-slate-200 p-4">
+          <div class="text-xs font-bold text-amber-700 mb-2">Book #${i + 1}</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <input data-sec="books" data-idx="${i}" data-key="title" value="${esc(b.title)}" class="adm-in px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold sm:col-span-2" />
+            <input data-sec="books" data-idx="${i}" data-key="price" value="${esc(b.price)}" placeholder="Price" class="adm-in px-3 py-2 rounded-lg border border-slate-200 text-xs" />
+            <input data-sec="books" data-idx="${i}" data-key="amazon" value="${esc(b.amazon)}" placeholder="Exact Amazon URL" class="adm-in px-3 py-2 rounded-lg border border-amber-200 text-xs" />
+            <input data-sec="books" data-idx="${i}" data-key="flipkart" value="${esc(b.flipkart)}" placeholder="Exact Flipkart URL" class="adm-in px-3 py-2 rounded-lg border border-blue-200 text-xs" />
+            <input data-sec="books" data-idx="${i}" data-key="prp" value="${esc(b.prp)}" placeholder="Exact PRP URL" class="adm-in px-3 py-2 rounded-lg border border-emerald-200 text-xs" />
+          </div>
+        </div>
+      `).join("");
+
+      adminList.innerHTML = `<h3 class="font-extrabold text-sm text-slate-800">Courses</h3>${courseHtml}<h3 class="font-extrabold text-sm text-slate-800 pt-2">Test Series</h3>${testHtml}<h3 class="font-extrabold text-sm text-slate-800 pt-2">Books</h3>${bookHtml}`;
+    }
+
+    adminList.addEventListener("input", (e) => {
+      const el = e.target;
+      if (!el.classList.contains("adm-in")) return;
+      const sec = el.dataset.sec;
+      const idx = Number(el.dataset.idx);
+      const key = el.dataset.key;
+      if (siteData[sec] && siteData[sec][idx]) {
+        siteData[sec][idx][key] = el.value.trim();
+        saveData();
+      }
+    });
+
+    document.getElementById("openAdminBtn").addEventListener("click", () => {
+      renderAdmin();
+      adminModal.classList.remove("hidden");
+    });
+    document.getElementById("closeAdminBtn").addEventListener("click", () => {
+      adminModal.classList.add("hidden");
+      renderAll();
+    });
+    document.getElementById("addItemBtn").addEventListener("click", () => {
+      siteData.books.unshift({
+        id: "b-" + Date.now(),
+        title: "New Book Title",
+        publisher: "Pindel Readers Publication",
+        meta: "Bilingual Edition",
+        isbn: "PRP 2026",
+        price: "₹0",
+        mrp: "",
+        badge: "New",
+        coverTone: "from-slate-900 to-blue-950",
+        amazon: "",
+        flipkart: "",
+        prp: "https://pindelreaders.com"
+      });
+      saveData();
+      renderAdmin();
+      showToast("New book item added!");
+    });
+    document.getElementById("resetDataBtn").addEventListener("click", () => {
+      siteData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      saveData();
+      renderAdmin();
+      showToast("Reset to default data.");
+    });
+    document.getElementById("downloadHtmlBtn").addEventListener("click", () => {
+      const docHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const sMark = "// /* __SITE_DATA_START__ */";
+      const eMark = "// /* __SITE_DATA_END__ */";
+      const sIdx = docHtml.indexOf(sMark);
+      const eIdx = docHtml.indexOf(eMark);
+      let out = docHtml;
+      if (sIdx !== -1 && eIdx !== -1) {
+        out = docHtml.slice(0, sIdx) + `${sMark}\n    const DEFAULT_DATA = ${JSON.stringify(siteData, null, 6)};\n    ` + docHtml.slice(eIdx);
+      }
+      const blob = new Blob([out], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Updated index.html downloaded!");
+    });
+
+    function renderAll() {
+      renderCourses();
+      renderTests();
+      renderBooks();
+      renderQuiz();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    renderAll();
+    navigate(window.location.hash.replace("#", "") || "home", false);
+  </script>
+</body>
+</html>
