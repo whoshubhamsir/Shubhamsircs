@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shubham Sir | Computer Science </title>
+  <title>Shubham Sir | Computer Science</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -686,13 +686,6 @@
           </div>
         </div>
         <div class="flex items-start gap-3">
-          <i data-lucide="mail" class="w-4 h-4 text-emerald-600 mt-1 shrink-0"></i>
-          <div>
-            <div class="font-bold text-slate-900">Direct Email</div>
-            <a href="mailto:soni04subham@gmail.com" class="text-blue-700 font-semibold">soni04subham@gmail.com</a>
-          </div>
-        </div>
-        <div class="flex items-start gap-3">
           <i data-lucide="map-pin" class="w-4 h-4 text-slate-600 mt-1 shrink-0"></i>
           <div>
             <div class="font-bold text-slate-900">Head Office Address</div>
@@ -701,22 +694,100 @@
         </div>
       </div>
 
-      <form id="contactForm" class="bg-white rounded-2xl border border-slate-200 p-6 space-y-3.5">
-        <h2 class="font-extrabold text-slate-900 text-base">Send a Quick Message</h2>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Your Name</label>
-          <input id="cName" type="text" required placeholder="e.g. Rahul Sharma" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      <form id="contactForm" class="bg-white rounded-2xl border border-slate-200 p-6 space-y-3.5" novalidate>
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="font-extrabold text-slate-900 text-base">Send a Direct Message</h2>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">Direct to Shubham Sir</span>
         </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Target Exam</label>
-          <input id="cExam" type="text" placeholder="e.g. BPSC TRE 4.0 / DSSSB / UGC NET" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+        <!-- Hidden Honeypot for Bots -->
+        <input type="text" id="cHoney" name="_honey" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="cName" class="block text-xs font-semibold text-slate-700 mb-1">Full Name <span class="text-rose-600">*</span></label>
+            <input id="cName" type="text" required minlength="2" placeholder="e.g. Rahul Sharma" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+          <div>
+            <label for="cMobile" class="block text-xs font-semibold text-slate-700 mb-1">Mobile Number (+91) <span class="text-rose-600">*</span></label>
+            <div class="flex items-center rounded-xl border border-slate-200 focus-within:ring-2 focus-within:ring-blue-500 overflow-hidden bg-white">
+              <span class="px-3 py-2.5 bg-slate-50 border-r border-slate-200 text-xs font-bold text-slate-600 select-none">+91</span>
+              <input id="cMobile" type="tel" inputmode="numeric" maxlength="10" required placeholder="10-digit mobile number" class="w-full px-3 py-2.5 text-sm focus:outline-none" />
+            </div>
+          </div>
         </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="cState" class="block text-xs font-semibold text-slate-700 mb-1">State / UT <span class="text-rose-600">*</span></label>
+            <select id="cState" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="">Select your State / UT</option>
+              <option>Andhra Pradesh</option>
+              <option>Arunachal Pradesh</option>
+              <option>Assam</option>
+              <option>Bihar</option>
+              <option>Chhattisgarh</option>
+              <option>Goa</option>
+              <option>Gujarat</option>
+              <option>Haryana</option>
+              <option>Himachal Pradesh</option>
+              <option>Jharkhand</option>
+              <option>Karnataka</option>
+              <option>Kerala</option>
+              <option>Madhya Pradesh</option>
+              <option>Maharashtra</option>
+              <option>Manipur</option>
+              <option>Meghalaya</option>
+              <option>Mizoram</option>
+              <option>Nagaland</option>
+              <option>Odisha</option>
+              <option>Punjab</option>
+              <option>Rajasthan</option>
+              <option>Sikkim</option>
+              <option>Tamil Nadu</option>
+              <option>Telangana</option>
+              <option>Tripura</option>
+              <option>Uttar Pradesh</option>
+              <option>Uttarakhand</option>
+              <option>West Bengal</option>
+              <option>Andaman &amp; Nicobar Islands</option>
+              <option>Chandigarh</option>
+              <option>Dadra &amp; Nagar Haveli and Daman &amp; Diu</option>
+              <option>Delhi (NCT)</option>
+              <option>Jammu &amp; Kashmir</option>
+              <option>Ladakh</option>
+              <option>Lakshadweep</option>
+              <option>Puducherry</option>
+            </select>
+          </div>
+          <div>
+            <label for="cExam" class="block text-xs font-semibold text-slate-700 mb-1">Target Exam</label>
+            <input id="cExam" type="text" placeholder="e.g. BPSC TRE 4.0 / DSSSB / EMRS" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+        </div>
+
         <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Message / Query</label>
+          <label for="cMsg" class="block text-xs font-semibold text-slate-700 mb-1">Message / Query <span class="text-rose-600">*</span></label>
           <textarea id="cMsg" rows="3" required placeholder="Write your doubt or course/book enquiry here..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
         </div>
-        <button type="submit" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-blue-700 text-white text-sm font-bold transition-colors">
-          Send via Email
+
+        <!-- Anti-Spam Human Verification -->
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2 text-xs font-bold text-slate-800">
+            <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+            <span>Human Verification: <span id="captchaQuestion" class="px-2 py-0.5 rounded bg-white border border-slate-300 font-mono text-blue-700"></span></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <input id="cCaptcha" type="text" inputmode="numeric" maxlength="3" required placeholder="Answer" class="w-20 px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-center bg-white focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            <button id="refreshCaptchaBtn" type="button" title="New Question" class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-700 text-xs font-bold">↻</button>
+          </div>
+        </div>
+
+        <div id="contactStatus" class="hidden rounded-xl px-3.5 py-2.5 text-xs font-semibold"></div>
+
+        <button id="contactSubmitBtn" type="submit" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-blue-700 text-white text-sm font-bold transition-colors inline-flex items-center justify-center gap-2">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>Send Message Directly</span>
         </button>
       </form>
     </div>
@@ -737,7 +808,6 @@
           <div class="space-y-1 text-slate-400">
             <div>Course Helpline: <a href="tel:+917665625262" class="text-cyan-300 hover:underline">+91 76656 25262</a></div>
             <div>Book Order: <a href="tel:+919610991981" class="text-cyan-300 hover:underline">+91 96109 91981</a></div>
-            <div>Email: <a href="mailto:soni04subham@gmail.com" class="text-cyan-300 hover:underline">soni04subham@gmail.com</a></div>
           </div>
         </div>
         <div>
@@ -1359,16 +1429,113 @@
       }).join("");
     }
 
-    // Contact Form
-    document.getElementById("contactForm").addEventListener("submit", (e) => {
+    // Direct-to-Email Contact Form (FormSubmit AJAX — Zero Mail App Popup)
+    let captchaExpected = 0;
+    function generateCaptcha() {
+      const a = Math.floor(Math.random() * 9) + 2;
+      const b = Math.floor(Math.random() * 9) + 1;
+      captchaExpected = a + b;
+      const qEl = document.getElementById("captchaQuestion");
+      if (qEl) qEl.textContent = `${a} + ${b} = ?`;
+      const inp = document.getElementById("cCaptcha");
+      if (inp) inp.value = "";
+    }
+    generateCaptcha();
+
+    document.getElementById("refreshCaptchaBtn").addEventListener("click", generateCaptcha);
+
+    // Keep mobile input strictly numeric (max 10 digits)
+    document.getElementById("cMobile").addEventListener("input", (e) => {
+      e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
+    });
+
+    function setContactStatus(type, msg) {
+      const box = document.getElementById("contactStatus");
+      box.classList.remove("hidden", "bg-emerald-50", "border-emerald-200", "text-emerald-800", "bg-rose-50", "border-rose-200", "text-rose-800", "border");
+      if (type === "ok") {
+        box.classList.add("bg-emerald-50", "border", "border-emerald-200", "text-emerald-800");
+      } else {
+        box.classList.add("bg-rose-50", "border", "border-rose-200", "text-rose-800");
+      }
+      box.textContent = msg;
+    }
+
+    document.getElementById("contactForm").addEventListener("submit", async (e) => {
       e.preventDefault();
+      if (document.getElementById("cHoney").value) return; // Bot honeypot
+
       const name = document.getElementById("cName").value.trim();
+      const mobile = document.getElementById("cMobile").value.trim();
+      const state = document.getElementById("cState").value.trim();
       const exam = document.getElementById("cExam").value.trim();
       const msg = document.getElementById("cMsg").value.trim();
-      const subject = encodeURIComponent(`Website Enquiry from ${name}${exam ? ' (' + exam + ')' : ''}`);
-      const body = encodeURIComponent(`Name: ${name}\nExam: ${exam}\n\nMessage:\n${msg}`);
-      window.location.href = `mailto:soni04subham@gmail.com?subject=${subject}&body=${body}`;
-      showToast("Opening your email app...");
+      const cap = document.getElementById("cCaptcha").value.trim();
+
+      if (name.length < 2) {
+        setContactStatus("err", "Please enter your full name (at least 2 characters).");
+        document.getElementById("cName").focus();
+        return;
+      }
+      if (!/^[6-9]\d{9}$/.test(mobile)) {
+        setContactStatus("err", "Please enter a valid 10-digit Indian mobile number (starting with 6, 7, 8, or 9).");
+        document.getElementById("cMobile").focus();
+        return;
+      }
+      if (!state) {
+        setContactStatus("err", "Please select your State / UT.");
+        document.getElementById("cState").focus();
+        return;
+      }
+      if (msg.length < 3) {
+        setContactStatus("err", "Please write your message or query.");
+        document.getElementById("cMsg").focus();
+        return;
+      }
+      if (Number(cap) !== captchaExpected) {
+        setContactStatus("err", "Incorrect verification answer. Please solve the math question again.");
+        generateCaptcha();
+        document.getElementById("cCaptcha").focus();
+        return;
+      }
+
+      const btn = document.getElementById("contactSubmitBtn");
+      const origHtml = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '<span>Sending message...</span>';
+
+      try {
+        const istTime = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
+        const resp = await fetch("https://formsubmit.co/ajax/soni04subham@gmail.com", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({
+            Name: name,
+            Mobile_Number: "+91 " + mobile,
+            State: state,
+            Target_Exam: exam || "Not specified",
+            Message: msg,
+            Submitted_At_IST: istTime,
+            _subject: `New Student Enquiry — ${name} (${state})`,
+            _template: "table",
+            _captcha: "false"
+          })
+        });
+        const data = await resp.json().catch(() => ({}));
+        if (resp.ok && (data.success === "true" || data.success === true || resp.status === 200)) {
+          setContactStatus("ok", "Thank you! Your message has been sent directly to Shubham Sir.");
+          showToast("Message sent successfully!");
+          document.getElementById("contactForm").reset();
+          generateCaptcha();
+        } else {
+          setContactStatus("err", data.message || "Could not send right now. Please try again in a moment.");
+        }
+      } catch (err) {
+        setContactStatus("err", "Network error while sending. Please check your internet connection and try again.");
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = origHtml;
+        if (window.lucide) lucide.createIcons();
+      }
     });
 
     // Admin Modal for Updating Links
