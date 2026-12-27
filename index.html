@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shubham Sir | Computer Science Educator</title>
+  <title>Shubham Sir | Computer Science</title>
   <meta name="description" content="Official Computer Science Hub of Shubham Swarnkar (Shubham Sir) — BPSC TRE 4.0, DSSSB, EMRS &amp; Rajasthan CS courses, test series, published books, daily CS quiz, and free Telegram PDFs." />
   <meta name="author" content="Shubham Swarnkar (Shubham Sir)" />
   <meta name="robots" content="index, follow" />
@@ -14,12 +14,18 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="Shubham Sir • Official CS Trust Hub" />
-  <meta property="og:title" content="Shubham Sir | Computer Science Courses, Books &amp; Daily CS Quiz" />
+  <meta property="og:title" content="Shubham Sir | Computer Science" />
   <meta property="og:description" content="Official hub of Shubham Swarnkar (Shubham Sir) — BPSC TRE 4.0, DSSSB, EMRS &amp; Computer Instructor batches, test series, 7 CS books, daily 10-MCQ quiz &amp; free Telegram PDFs." />
   <meta property="og:url" content="https://whoshubhamsir.pages.dev/" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://whoshubhamsir.pages.dev/og-banner.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Shubham Sir — Computer Science Courses, 8+ Books &amp; Daily CS Quiz" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://whoshubhamsir.pages.dev/og-banner.jpg" />
   <meta name="twitter:site" content="@whoshubhamsir" />
-  <meta name="twitter:title" content="Shubham Sir | Computer Science Courses, Books &amp; Daily CS Quiz" />
+  <meta name="twitter:title" content="Shubham Sir | Computer Science" />
   <meta name="twitter:description" content="Official hub of Shubham Swarnkar (Shubham Sir) — verified CS courses, test series, published books, daily CS MCQ quiz &amp; free Telegram PDFs." />
   <script type="application/ld+json">
 {
@@ -50,13 +56,43 @@
         "https://x.com/whoshubhamsir",
         "https://www.linkedin.com/in/whoshubhamsir",
         "https://openlibrary.org/authors/OL17191872A"
-      ]
+      ],
+      "image": "https://whoshubhamsir.pages.dev/og-banner.jpg"
     },
     {
       "@type": "WebSite",
       "name": "Shubham Sir | Official CS Trust Hub",
       "url": "https://whoshubhamsir.pages.dev/",
       "description": "Official Computer Science hub by Shubham Swarnkar (Shubham Sir) featuring BPSC TRE 4.0, DSSSB, EMRS & RPSC courses, test series, daily CS MCQ quiz, and published books."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I search for a course code (1983, 2049, 3048) on the Kautilya App?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the Kautilya Classes App, enter the exact batch or test series code (such as 1983 or 2049) in the search bar, or click the direct Enroll button on this website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is Free Delivery available on book orders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Orders of ₹500 or more on Pindel Readers Publication (pindelreaders.com) — including the NCERT Theory + 9,000+ MCQs Combo (₹541) — qualify for free delivery across India."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the courses and books available in both Hindi and English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, all core batches, test series, and specialist Computer Science books are designed in a 100% Bilingual (Hindi + English) format."
+          }
+        }
+      ]
     }
   ]
 }
@@ -403,7 +439,7 @@
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-slate-200">
       <div>
         <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Kautilya Classes Official Batches</span>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Computer Science Courses</h1>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Computer Science Courses</h2>
         <p class="text-sm text-slate-600 mt-1">Bilingual (Hindi + English) Live + Recorded courses with E-Notes &amp; Panel PDFs.</p>
       </div>
       <div id="courseFilterTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
@@ -441,7 +477,7 @@
   <section id="page-test-series" class="page-view flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-10">
     <div class="pb-6 border-b border-slate-200">
       <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">CBT Interface • All-India Rank • Bilingual Solutions</span>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Computer Science Test Series</h1>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Computer Science Test Series</h2>
       <p class="text-sm text-slate-600 mt-1">Exam-level bilingual mock tests with step-by-step explanations on Kautilya Classes App.</p>
     </div>
 
@@ -495,7 +531,8 @@
           <span id="quizScoreBadge" class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-900 text-xs font-extrabold">Score: 0 / 10</span>
           <button id="dailyQuizBtn" type="button" class="px-3 py-1.5 rounded-xl bg-slate-900 text-white text-xs font-bold">Today's Daily 10</button>
           <button id="randomQuizBtn" type="button" class="px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-bold">New Random 10</button>
-          <button id="resetQuizBtn" type="button" class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 border border-blue-200 text-xs font-bold">Restart</button>
+          <button id="resetQuizBtn" type="button" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 text-slate-700 text-xs font-bold">Reset</button>
+          <button id="shareQuizBtn" type="button" class="px-3 py-1.5 rounded-xl bg-green-600 text-white text-xs font-bold">Share Score</button>
         </div>
       </div>
       <div id="quizContainer" class="mt-5 space-y-4"></div>
@@ -507,7 +544,7 @@
     <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-slate-200">
       <div>
         <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Pindel Readers Publication &amp; Kautilya Publications</span>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Published Computer Science Books</h1>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Published Computer Science Books</h2>
         <p class="text-sm text-slate-600 mt-1">Direct verified links for <strong>Amazon, Flipkart &amp; Pindel Readers</strong> (Free delivery on ₹500+ orders at PRP).</p>
       </div>
       <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs font-bold">
@@ -522,7 +559,7 @@
   <section id="page-updates" class="page-view flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10">
     <div class="pb-6 border-b border-slate-200">
       <span class="text-xs font-bold uppercase tracking-wider text-blue-700">2026–2027 Roadmap &amp; Help</span>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Exam Updates &amp; Student FAQ</h1>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Exam Updates &amp; Student FAQ</h2>
     </div>
 
     <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -533,7 +570,7 @@
       </div>
       <div class="bg-white rounded-2xl border border-slate-200 p-5">
         <div class="text-xs font-bold text-amber-700">Launched 16 Dec 2026</div>
-        <h3 class="font-bold text-slate-900 mt-1">NCERT सार संग्रह + UGC NET CS Batch</h3>
+        <h3 class="font-bold text-slate-900 mt-1">NCERT Complete Theory + UGC NET CS Batch</h3>
         <p class="text-xs text-slate-600 mt-1.5">Class 11–12 CS &amp; IP Bilingual Theory Book is now live; UGC NET CS Paper-2 live classes begin on 1 Jan 2027.</p>
       </div>
       <div class="bg-white rounded-2xl border border-slate-200 p-5">
@@ -568,7 +605,7 @@
           <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
             Verified Educator &amp; Author
           </span>
-          <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Shubham Swarnkar (Shubham Sir)</h1>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Shubham Swarnkar (Shubham Sir)</h2>
           <p class="text-sm text-slate-600 mt-1">BCA, MCA • Govt. Basic Computer Instructor (Govt. of Rajasthan) • Senior CS Faculty at Kautilya Classes, Jodhpur</p>
         </div>
       </div>
@@ -608,7 +645,7 @@
       <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-cyan-800 text-xs font-bold uppercase tracking-wider">
         <i data-lucide="share-2" class="w-3.5 h-3.5"></i> Stay Connected Across Platforms
       </span>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Connect with Us</h1>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Connect with Us</h2>
       <p class="text-sm text-slate-600 mt-2">
         Tap any official platform below to join daily live classes, download free PDFs, get exam alerts, or message Shubham Sir directly.
       </p>
@@ -1727,7 +1764,7 @@
   </script>
   <!-- Floating HD Book Cover Hover Zoom Preview (~2x Size) -->
   <div id="bookZoomPreview" aria-hidden="true">
-    <img id="bookZoomImg" src="" alt="" />
+    <img id="bookZoomImg" src="" alt="Book cover preview" />
     <div id="bookZoomCaption" class="mt-2 text-center px-2">
       <div id="bookZoomTitle" class="text-xs font-extrabold text-slate-900 leading-snug line-clamp-2"></div>
       <div id="bookZoomIsbn" class="text-[12px] font-mono font-bold text-blue-700 mt-0.5"></div>
@@ -1790,5 +1827,37 @@
       }, { passive: true });
     })();
   </script>
+
+  <!-- Floating Quick Actions (Back-to-Top & WhatsApp Helpline) -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2.5">
+    <button id="backToTopBtn" type="button" aria-label="Back to top" title="Back to top" class="hidden w-11 h-11 rounded-full bg-slate-900/95 text-white border border-slate-700 shadow-lg flex items-center justify-center transition hover:scale-105">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+    </button>
+    <a id="floatingWhatsAppBtn" href="https://wa.me/917665625262?text=Hello%20Shubham%20Sir%2C%20I%20visited%20your%20official%20website%20and%20have%20a%20query%20about%20Computer%20Science%20courses%20or%20books." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Helpline" title="Chat on WhatsApp" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-emerald-600 text-white font-bold text-sm shadow-xl border border-emerald-400/40 transition hover:scale-105">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.504 2 2.008 6.496 2.008 12.023c0 1.766.461 3.49 1.337 5.012L2 22l5.095-1.336a9.97 9.97 0 0 0 4.936 1.305h.004c5.526 0 10.022-4.496 10.022-10.023C22.057 6.496 17.558 2 12.031 2zm5.845 14.228c-.246.693-1.43 1.326-1.99 1.41-.513.076-1.178.108-1.9-.122-.438-.139-1.001-.325-1.72-.636-3.025-1.307-5.001-4.353-5.152-4.554-.151-.201-1.231-1.638-1.231-3.124 0-1.487.779-2.217 1.055-2.52.276-.302.603-.378.804-.378.201 0 .402.002.578.011.186.009.435-.071.681.52.251.603.854 2.089.93 2.24.075.151.126.327.025.528-.101.201-.151.327-.302.503-.151.176-.317.393-.452.528-.151.151-.308.315-.132.617.176.302.782 1.29 1.679 2.09 1.154 1.029 2.127 1.348 2.429 1.499.302.151.478.126.654-.075.176-.201.754-.88.955-1.182.201-.302.402-.251.679-.151.276.101 1.759.83 2.061.981.302.151.503.226.578.352.076.126.076.729-.17 1.422z"/></svg>
+      <span class="hidden sm:inline">WhatsApp Help</span>
+    </a>
+  </div>
+  <script>
+    (function () {
+      const topBtn = document.getElementById('backToTopBtn');
+      if (topBtn) {
+        window.addEventListener('scroll', () => {
+          topBtn.classList.toggle('hidden', window.scrollY < 320);
+        }, { passive: true });
+        topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+      }
+      const shareBtn = document.getElementById('shareQuizBtn');
+      if (shareBtn) {
+        shareBtn.addEventListener('click', () => {
+          const badge = document.getElementById('quizScoreBadge');
+          const scoreText = badge ? badge.textContent.trim() : 'Score: 0 / 10';
+          const msg = `I got ${scoreText} on Shubham Sir's Daily Computer Science Quiz! Test your CS prep with today's 10 MCQs: https://whoshubhamsir.pages.dev/#test-series`;
+          window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+
 </body>
 </html>
