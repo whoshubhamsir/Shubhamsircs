@@ -255,10 +255,10 @@
         <a href="#contact" data-route="contact" class="nav-link px-3 xl:px-3.5 py-2 rounded-xl whitespace-nowrap hover:text-white hover:bg-white/10 transition-colors">Connect with Us</a>
       </nav>
 
-      <!-- Telegram CTA -->
-      <a href="https://t.me/shubhamsir_CS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 text-xs sm:text-sm font-extrabold whitespace-nowrap shrink-0 transition-colors shadow-sm">
-        <i data-lucide="send" class="w-4 h-4"></i>
-        <span>Free PDFs (Telegram)</span>
+      <!-- Free PDFs Hub CTA -->
+      <a href="#pdfs" data-route="pdfs" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 text-xs sm:text-sm font-extrabold whitespace-nowrap shrink-0 transition-colors shadow-sm">
+        <i data-lucide="folder-down" class="w-4 h-4"></i>
+        <span>Free PDFs</span>
       </a>
     </div>
 
@@ -305,7 +305,7 @@
             </div>
 
             <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-[12px] font-semibold text-slate-300">
-              <button type="button" data-route="updates" data-scroll="pyqVault" class="inline-flex items-center gap-1.5 text-cyan-300 hover:text-amber-300 underline decoration-cyan-400/50 underline-offset-4 transition-colors">
+              <button type="button" data-route="pdfs" class="inline-flex items-center gap-1.5 text-cyan-300 hover:text-amber-300 underline decoration-cyan-400/50 underline-offset-4 transition-colors">
                 <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Free Syllabus &amp; PYQ PDFs (15)
               </button>
               <span class="text-slate-600" aria-hidden="true">•</span>
@@ -454,7 +454,7 @@
             </p>
           </div>
           <div class="mt-4 flex flex-wrap items-center gap-2.5">
-            <button type="button" data-route="updates" data-scroll="pyqVault" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 text-xs font-extrabold transition-colors">
+            <button type="button" data-route="pdfs" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 text-xs font-extrabold transition-colors">
               <i data-lucide="file-down" class="w-4 h-4"></i> Open Free PDF Vault (15 PDFs) →
             </button>
             <a href="https://t.me/shubhamsir_CS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 text-xs font-bold transition-colors">
@@ -615,6 +615,52 @@
   </section>
 
   <!-- ==================== PAGE 6: UPDATES & FAQ ==================== -->
+  <!-- ==================== PAGE: FREE PDFS ==================== -->
+  <section id="page-pdfs" class="page-view flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10">
+    <div class="pb-5 border-b border-slate-200">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-cyan-700">
+            <i data-lucide="folder-down" class="w-4 h-4"></i> Official Free Downloads
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Free Syllabus &amp; PYQ PDF Library</h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">Verified Bihar STET CS Syllabus, BPSC TRE 1.0, 2.0 &amp; 3.0 Papers, and Rajasthan RSSB Basic &amp; Senior Computer Instructor (2022) Papers with Final Answer Keys.</p>
+        </div>
+        <div class="relative w-full md:w-72 shrink-0">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="pdfSearchInput" type="search" placeholder="Search TRE, STET, RSSB, Key..." class="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-cyan-400" />
+        </div>
+      </div>
+
+      <div id="pdfFilterTabs" class="mt-4 flex flex-wrap items-center gap-2">
+        <button type="button" data-pfilter="all" class="pfilter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-900 text-white">All (15)</button>
+        <button type="button" data-pfilter="syllabus" class="pfilter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">Syllabus (1)</button>
+        <button type="button" data-pfilter="tre1" class="pfilter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">TRE 1.0 (2)</button>
+        <button type="button" data-pfilter="tre2" class="pfilter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">TRE 2.0 (4)</button>
+        <button type="button" data-pfilter="tre3" class="pfilter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">TRE 3.0 (4)</button>
+        <button type="button" data-pfilter="rssb" class="pfilter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">Rajasthan RSSB (4)</button>
+      </div>
+    </div>
+
+    <div id="pyqVaultGrid" class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+    <!-- Daily Class PDFs Telegram Banner -->
+    <div class="mt-8 rounded-3xl bg-gradient-to-r from-slate-900 via-slate-900 to-cyan-950 text-white border border-slate-800 p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5 shadow-sm">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-cyan-400/15 border border-cyan-400/30 text-cyan-300 text-[11px] font-bold uppercase tracking-wider">
+          <i data-lucide="send" class="w-3.5 h-3.5"></i> Daily Live Class Notes
+        </div>
+        <h3 class="text-lg sm:text-xl font-extrabold text-white mt-2">Want Daily Mission 407 Panel PDFs &amp; Practice Sheets?</h3>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
+          Join Shubham Sir's official Telegram channel <strong>@shubhamsir_CS</strong> for daily 6:30 PM class PDFs, quick revision sheets, and instant exam notifications.
+        </p>
+      </div>
+      <a href="https://t.me/shubhamsir_CS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 text-xs sm:text-sm font-extrabold whitespace-nowrap shrink-0 transition-colors shadow-lg">
+        <i data-lucide="send" class="w-4 h-4"></i> Join Telegram (@shubhamsir_CS)
+      </a>
+    </div>
+  </section>
+
   <section id="page-updates" class="page-view flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10">
     <div class="pb-6 border-b border-slate-200">
       <span class="text-xs font-bold uppercase tracking-wider text-blue-700">2026–2027 Roadmap &amp; Help</span>
@@ -637,8 +683,8 @@
           </p>
         </div>
         <div class="mt-4 pt-3 border-t border-slate-100">
-          <a href="https://www.youtube.com/@KAUTILYATECHNICALCLASSES" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-cyan-700 hover:text-slate-900 transition-colors">
-            Join Live on YouTube <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          <a href="https://youtube.com/playlist?list=PLSlarQMKuH-8&amp;si=r-YlHRQC5CI1OEIq" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-cyan-700 hover:text-slate-900 transition-colors">
+            Watch Mission 407 Playlist <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
           </a>
         </div>
       </article>
@@ -685,31 +731,7 @@
         </div>
       </article>
     </div>
-
-    <!-- Free Official Syllabus & PYQ PDF Vault -->
-    <div id="pyqVault" class="mt-8 bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm">
-      <div class="pb-5 border-b border-slate-200">
-        <div>
-          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-cyan-700">
-            <i data-lucide="folder-down" class="w-4 h-4"></i> Official Free Downloads
-          </span>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">Free Official Syllabus &amp; PYQ PDF Vault</h2>
-          <p class="text-xs sm:text-sm text-slate-600 mt-1">Verified Bihar STET CS Syllabus, BPSC TRE 1.0, 2.0 &amp; 3.0 Papers, and Rajasthan RSSB Basic &amp; Senior Computer Instructor (2022) Papers with Final Answer Keys.</p>
-        </div>
-        <div id="pdfFilterTabs" class="mt-4 flex flex-wrap items-center gap-2">
-          <button type="button" data-pfilter="all" class="pfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-900 text-white">All (15)</button>
-          <button type="button" data-pfilter="syllabus" class="pfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200">Syllabus (1)</button>
-          <button type="button" data-pfilter="tre1" class="pfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200">TRE 1.0 (2)</button>
-          <button type="button" data-pfilter="tre2" class="pfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200">TRE 2.0 (4)</button>
-          <button type="button" data-pfilter="tre3" class="pfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200">TRE 3.0 (4)</button>
-          <button type="button" data-pfilter="rssb" class="pfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200">Rajasthan RSSB (4)</button>
-        </div>
-      </div>
-
-      <div id="pyqVaultGrid" class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-    </div>
-
-    <div class="mt-8 space-y-3" id="faqList">
+<div class="mt-8 space-y-3" id="faqList">
       <details class="bg-white rounded-2xl border border-slate-200 p-5" open>
         <summary class="font-bold text-slate-900 text-sm cursor-pointer">How do I search for a course code (1983, 2049, 3048) on the Kautilya App?</summary>
         <p class="text-xs sm:text-sm text-slate-600 mt-2">Open the Kautilya Classes App, enter the exact batch or test series code (such as <strong>1983</strong> or <strong>2049</strong>) in the search bar, or click the direct Enroll button on this website.</p>
@@ -1383,7 +1405,7 @@
     }
 
     // Multi-page Router
-    const VALID_ROUTES = ["home", "courses", "test-series", "books", "updates", "profile", "contact"];
+    const VALID_ROUTES = ["home", "courses", "test-series", "books", "pdfs", "updates", "profile", "contact"];
     function navigate(route, updateHash = true) {
       const target = VALID_ROUTES.includes(route) ? route : "home";
       document.querySelectorAll(".page-view").forEach(el => el.classList.remove("active"));
@@ -1649,12 +1671,20 @@
     ];
 
     let activePdfFilter = "all";
+    let activePdfQuery = "";
     function renderPyqVault() {
       const grid = document.getElementById("pyqVaultGrid");
       if (!grid) return;
-      const items = activePdfFilter === "all"
-        ? OFFICIAL_PDFS
-        : OFFICIAL_PDFS.filter(p => p.cat === activePdfFilter);
+      const q = activePdfQuery.trim().toLowerCase();
+      const items = OFFICIAL_PDFS.filter(p => {
+        const matchCat = activePdfFilter === "all" || p.cat === activePdfFilter;
+        const matchQ = !q || (p.title + " " + p.exam + " " + p.type + " " + p.meta).toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      if (!items.length) {
+        grid.innerHTML = `<div class="md:col-span-2 rounded-2xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-500">No PDF matched "<strong>${esc(activePdfQuery)}</strong>". Try clearing the search or switching tabs.</div>`;
+        return;
+      }
       grid.innerHTML = items.map(p => {
         const typeStyle = p.type === "Official Syllabus"
           ? "bg-amber-50 text-amber-800 border-amber-200"
@@ -1697,9 +1727,16 @@
         activePdfFilter = btn.dataset.pfilter;
         document.querySelectorAll(".pfilter-btn").forEach(b => {
           b.className = b.dataset.pfilter === activePdfFilter
-            ? "pfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-900 text-white"
-            : "pfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200";
+            ? "pfilter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-900 text-white"
+            : "pfilter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-white border border-slate-200 text-slate-700 hover:bg-slate-50";
         });
+        renderPyqVault();
+      });
+    }
+    const pdfSearchEl = document.getElementById("pdfSearchInput");
+    if (pdfSearchEl) {
+      pdfSearchEl.addEventListener("input", (e) => {
+        activePdfQuery = e.target.value || "";
         renderPyqVault();
       });
     }
