@@ -233,6 +233,88 @@
       background-color: #facc15 !important;
       color: #091326 !important;
     }
+  
+    /* Course Fee Notice Modal */
+    #courseFeeNoticeModal {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      animation: cfFadeIn 0.22s ease-out;
+    }
+    #courseFeeNoticeModal.open { display: flex; }
+    @keyframes cfFadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .cf-notice-card {
+      width: 100%;
+      max-width: 440px;
+      border-radius: 1.25rem;
+      overflow: hidden;
+      background: #0f172a;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(250, 204, 21, 0.12);
+      transform: translateY(0);
+      animation: cfPopIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes cfPopIn {
+      from { opacity: 0; transform: scale(0.94) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .cf-notice-banner {
+      position: relative;
+      background: linear-gradient(135deg, #0b1630 0%, #132852 55%, #0e2240 100%);
+      padding: 1.35rem 1.5rem 1.15rem;
+      text-align: center;
+      border-bottom: 1px solid rgba(250, 204, 21, 0.22);
+    }
+    .cf-notice-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #091326;
+      background: #facc15;
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    .cf-notice-body {
+      padding: 1.35rem 1.5rem 1.5rem;
+      text-align: center;
+    }
+    .cf-notice-btn {
+      width: 100%;
+      margin-top: 1.15rem;
+      padding: 0.82rem 1.25rem;
+      border-radius: 0.75rem;
+      border: none;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.01em;
+      color: #091326;
+      background: linear-gradient(135deg, #38bdf8 0%, #22d3ee 100%);
+      box-shadow: 0 8px 24px rgba(56, 189, 248, 0.28);
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+    .cf-notice-btn:hover {
+      background: #facc15 !important;
+      color: #091326 !important;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 26px rgba(250, 204, 21, 0.35);
+    }
+
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -1474,6 +1556,7 @@
       }
       window.scrollTo({ top: 0, behavior: "smooth" });
       if (window.lucide) lucide.createIcons();
+      if (target === "courses" && window.showCourseFeeNotice) window.showCourseFeeNotice();
     }
 
     document.addEventListener("click", (e) => {
@@ -2328,6 +2411,77 @@
           const msg = `I got ${scoreText} on Shubham Sir's Daily Computer Science Quiz! Test your CS prep with today's 10 MCQs: https://whoshubhamsir.pages.dev/#test-series`;
           window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
         });
+      }
+    })();
+  </script>
+
+
+  <!-- Course Page Official Fee Notice Modal -->
+  <div id="courseFeeNoticeModal" role="dialog" aria-modal="true" aria-labelledby="cfNoticeTitle">
+    <div class="cf-notice-card">
+      <div class="cf-notice-banner">
+        <div class="cf-notice-pill">Official Fee Notice</div>
+        <div style="display:flex;justify-content:center;margin:0.25rem 0 0.5rem;">
+          <svg width="96" height="78" viewBox="0 0 96 78" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="24" y="4" width="48" height="70" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+            <rect x="30" y="13" width="36" height="46" rx="4" fill="#1e293b"/>
+            <circle cx="48" cy="66" r="3" fill="#38bdf8"/>
+            <rect x="41" y="8" width="14" height="2.5" rx="1.25" fill="#475569"/>
+            <circle cx="48" cy="30" r="11" fill="#facc15" fill-opacity="0.18" stroke="#facc15" stroke-width="2"/>
+            <text x="48" y="35" text-anchor="middle" fill="#facc15" font-size="14" font-weight="800" font-family="system-ui, sans-serif">₹</text>
+            <rect x="35" y="46" width="26" height="5" rx="2.5" fill="#22d3ee"/>
+            <circle cx="72" cy="18" r="12" fill="#10b981"/>
+            <path d="M67 18.2L70.5 21.5L77.5 14.5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 id="cfNoticeTitle" style="margin:0;color:#f8fafc;font-size:1.18rem;font-weight:800;line-height:1.3;">
+          Final Prices Apply on the Official App
+        </h3>
+      </div>
+      <div class="cf-notice-body">
+        <p style="margin:0;color:#cbd5e1;font-size:0.92rem;line-height:1.6;">
+          Course fees and discount offers shown here are for quick reference and may change during special offers or batch updates.
+        </p>
+        <div style="margin-top:0.85rem;padding:0.75rem 0.9rem;border-radius:0.75rem;background:rgba(250,204,21,0.09);border:1px solid rgba(250,204,21,0.28);color:#fef08a;font-size:0.86rem;font-weight:600;line-height:1.5;">
+          The final, applicable price of all courses will always be the live fee shown inside the official Kautilya Classes Application at the time of enrollment.
+        </div>
+        <button type="button" id="cfNoticeOkBtn" class="cf-notice-btn">
+          OK, I Understand
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const modal = document.getElementById('courseFeeNoticeModal');
+      const okBtn = document.getElementById('cfNoticeOkBtn');
+      if (!modal || !okBtn) return;
+
+      function closeNotice() {
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+        try { sessionStorage.setItem('coursesFeeNoticeAck', '1'); } catch (e) {}
+      }
+
+      window.showCourseFeeNotice = function () {
+        let ack = false;
+        try { ack = sessionStorage.getItem('coursesFeeNoticeAck') === '1'; } catch (e) {}
+        if (!ack) {
+          modal.classList.add('open');
+          document.body.style.overflow = 'hidden';
+          setTimeout(() => okBtn.focus(), 60);
+        }
+      };
+
+      okBtn.addEventListener('click', closeNotice);
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('open')) closeNotice();
+      });
+
+      // Trigger if landing directly on #courses
+      if (window.location.hash === '#courses') {
+        setTimeout(() => window.showCourseFeeNotice(), 150);
       }
     })();
   </script>
